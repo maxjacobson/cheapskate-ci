@@ -6,6 +6,7 @@ workflows:
     '.github/workflows/ci.yml':
         - 'actions/cache@v4.3.0'
         - 'actions/checkout@v7.0.1'
+    '.github/workflows/dependabot-auto-merge.yml': []
     '.github/workflows/verify-lockfile.yml':
         - 'actions/checkout@v7.0.1'
 dependencies:
